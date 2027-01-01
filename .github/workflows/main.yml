@@ -26,4 +26,4 @@ jobs:
       with:
         context: .
         push: true
-	    tags: ${{ secrets.DOCKER_USERNAME }}/hello-frontend-pxy:latest
+        tags: "${{ secrets.DOCKER_USERNAME }}/pushpush_express:latest"
